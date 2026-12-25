@@ -3,3 +3,5 @@ Welcome to my Oracle ACE repository, a collection of solutions, accelerators, be
 
 Videos:
 Visual Builder Studio Tutorial - https://youtu.be/QdwA-1JUiis?si=ylmNgXo6zQL1bpzp
+Single select with SDP | Filter as you type - https://youtu.be/ZUW4A1816pQ?si=A5VxzHQvht8CA0cA
+Oracle ORDS Tutorial - https://youtu.be/HryCf2NUcrE?si=L0a7YPAHqOUclFdv
